@@ -1,0 +1,151 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #d3d3ef;
+    border-radius: 5px;
+    width: 80%;
+    margin: 0 auto;
+    height: 80px;
+}
+nav{
+    display: flex;
+    gap: 25px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: "Arial", sans-serif;
+}
+#logo{
+    width: 70px;
+    height: 25px;
+    padding: 10px;
+    background-color: blue;
+    font-family: "Arial", sans-serif;
+    font-size: larger;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+#buy{
+    width: 70px;
+    height: 15px;
+    padding: 5px;
+    background-color: blue;
+    font-family: "Arial", sans-serif;
+    font-size: small;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+.down{
+    display: none;
+    position: absolute;
+}
+.drop:hover .down{
+    display: block;
+}
+h1{
+    font-family: "Arial", sans-serif;
+    font-size: xxx-large;
+    font-weight: 800;
+    margin-left: 150px;
+    margin-top: 50px;
+}
+h3{
+    color: blue;
+    font-family: "Arial", sans-serif;
+    margin-left: 150px;
+    font-size: 30px;
+}
+#desc{
+    font-family: "Arial", sans-serif;
+    font-size: 18px;
+    margin-left: 150px;
+    line-height: 30px;
+}
+#specs{
+    margin-left: 150px;
+    line-height: 40px;
+    font-family: "Arial", sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+#reg{
+    margin-left: 150px;
+    padding: 10px;
+    background-color: blue;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 50px;
+}
+#view{
+    margin-left: 170px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    color: blue;
+    border: 2px solid blue;
+    font-family: "Arial", sans-serif;
+    display: inline-block;
+}
+#view:hover{
+    background-color: blue;
+    color: white;
+}
+b{
+    margin-left: 150px;
+    font-family: "Arial", sans-serif;
+}
+#over{
+    text-align: right;
+    margin-right: 150px;
+}
+#main{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+#right{
+    margin-right: 150px;
+    margin-top: 100px;
+    text-align: right;
+    width: 50%;
+    position: relative;
+}
+#left{
+    width: 50%;
+}
+.over{
+    position: absolute;
+    color: black;
+    font-family: "Arial", sans-serif;
+    padding: 3px;
+    border-radius: 40px;
+    background-color: white;
+    margin-right: -70px;
+    border: 2px solid blue;
+}
+.over:nth-child(1) {
+  top: 30px;
+  right: 50px;
+}
+
+.over:nth-child(2) {
+  top: 100px;
+  right: 50px;
+}
+
+.over:nth-child(3) {
+  top: 170px;
+  right: 50px;
+}
+img{
+    border-radius: 10px;
+}
